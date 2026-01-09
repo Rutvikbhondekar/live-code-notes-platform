@@ -2,7 +2,7 @@ const express = require("express");
 const http = require("http");
 const cors = require("cors");
 require("dotenv").config();
-const connectDB = require("./config/db");
+// const connectDB = require("./config/db");
 const authRoutes = require("./routes/authRoutes");
 const noteRoutes = require("./routes/noteRoutes");
 const socketHandler = require("./sockets/socketHandler");
@@ -23,7 +23,7 @@ app.use("/api/auth", authRoutes);
 app.use("/api/notes", noteRoutes);
 const PORT = process.env.PORT || 5000;
 
-connectDB();
+// connectDB();
 
 server.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
